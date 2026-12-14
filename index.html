@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Akram Technologies creates modern, professional and responsive websites for businesses and individuals.">
+  <title>Akram Technologies | Modern Web Solutions</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #07111f;
+      color: #f1f5f9;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #0b1728;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo {
+      font-size: 23px;
+      font-weight: bold;
+      color: #22d3ee;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 22px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #22d3ee;
+    }
+
+    .hero {
+      min-height: 570px;
+      padding: 110px 8%;
+      display: flex;
+      align-items: center;
+      background: linear-gradient(120deg, #07111f, #102d45);
+    }
+
+    .hero-content {
+      max-width: 700px;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 65px);
+      line-height: 1.15;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      color: #22d3ee;
+    }
+
+    .hero p {
+      color: #b6c5d6;
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 13px 25px;
+      background: #06b6d4;
+      color: #07111f;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 80px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 34px;
+      margin-bottom: 15px;
+    }
+
+    .section-intro {
+      text-align: center;
+      color: #a7b6c8;
+      margin-bottom: 40px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: #102238;
+      padding: 28px;
+      border: 1px solid #1e3a52;
+      border-radius: 10px;
+    }
+
+    .card h3 {
+      color: #22d3ee;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #b6c5d6;
+    }
+
+    .about {
+      background: #0b1728;
+      text-align: center;
+    }
+
+    .about p {
+      max-width: 750px;
+      margin: auto;
+      color: #b6c5d6;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #0b1728;
+      color: #94a3b8;
+    }
+
+    @media (max-width: 650px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav a {
+        margin: 0 7px;
+        font-size: 12px;
+      }
+
+      .hero {
+        padding: 80px 7%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">AKRAM TECHNOLOGIES</div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Building Your <span>Digital Future.</span></h1>
+
+      <p>
+        We create modern, professional and responsive websites
+        that help businesses grow and succeed online.
+      </p>
+
+      <a href="#contact" class="button">Let's Work Together</a>
+    </div>
+  </section>
+
+  <section id="services">
+    <h2 class="section-title">Our Services</h2>
+    <p class="section-intro">Digital solutions for your business.</p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Website Development</h3>
+        <p>Professional websites designed for businesses and individuals.</p>
+      </div>
+
+      <div class="card">
+        <h3>Responsive Design</h3>
+        <p>Websites that work smoothly on phones, tablets and computers.</p>
+      </div>
+
+      <div class="card">
+        <h3>Website Redesign</h3>
+        <p>Modernise your existing website with a fresh design.</p>
+      </div>
+
+      <div class="card">
+        <h3>Website Maintenance</h3>
+        <p>Website updates, improvements and ongoing support.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h2 class="section-title">About Akram Technologies</h2>
+
+    <p>
+      Akram Technologies is a growing digital brand focused on
+      creating modern websites and practical digital solutions.
+      Our goal is to help businesses build a strong online presence
+      through clean design and reliable web experiences.
+    </p>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 class="section-title">Let's Build Something Great</h2>
+
+    <p class="section-intro">
+      Have a project in mind? Get in touch with us.
+    </p>
+
+    <a class="button"
+       href="mailto:YOUR-EMAIL@example.com?subject=Website%20Enquiry">
+      Contact Us
+    </a>
+  </section>
+
+  <footer>
+    <p>© 2026 Akram Technologies. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
