@@ -1,1 +1,265 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Golden Fork | Restaurant</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #171512;
+  color: #fff;
+}
+
+header {
+  background: #211d18;
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #e7bd72;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.hero {
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  padding: 80px 8%;
+  background: linear-gradient(90deg, #171512, #17151299),
+  url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero h1 {
+  font-size: 55px;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: #e7bd72;
+}
+
+.hero p {
+  color: #ddd;
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.button {
+  display: inline-block;
+  background: #d6a957;
+  color: #171512;
+  padding: 14px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+section {
+  padding: 75px 8%;
+}
+
+.title {
+  text-align: center;
+  font-size: 35px;
+  margin-bottom: 15px;
+  color: #e7bd72;
+}
+
+.intro {
+  text-align: center;
+  color: #ccc;
+  margin-bottom: 40px;
+}
+
+.menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+}
+
+.food-card {
+  background: #28231d;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.food-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.food-card div {
+  padding: 20px;
+}
+
+.food-card h3 {
+  color: #e7bd72;
+  margin-bottom: 10px;
+}
+
+.price {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+  color: #e7bd72;
+}
+
+.about {
+  background: #211d18;
+  text-align: center;
+}
+
+.about p {
+  max-width: 700px;
+  margin: auto;
+  color: #ccc;
+  line-height: 1.8;
+}
+
+.booking {
+  text-align: center;
+}
+
+footer {
+  background: #211d18;
+  text-align: center;
+  padding: 25px;
+  color: #aaa;
+}
+
+@media(max-width: 650px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav a {
+    margin: 0 7px;
+    font-size: 13px;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">THE GOLDEN FORK</div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#booking">Booking</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h1>Experience <span>Fine Dining</span></h1>
+
+    <p>
+      Delicious food, beautiful atmosphere
+      and unforgettable moments.
+    </p>
+
+    <a href="#menu" class="button">Explore Our Menu</a>
+  </div>
+</section>
+
+<section id="menu">
+  <h2 class="title">Our Popular Menu</h2>
+  <p class="intro">Fresh ingredients. Amazing flavours.</p>
+
+  <div class="menu">
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=700">
+      <div>
+        <h3>Italian Pizza</h3>
+        <p>Fresh mozzarella, tomato and basil.</p>
+        <span class="price">€14.99</span>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700">
+      <div>
+        <h3>Classic Burger</h3>
+        <p>Juicy beef burger with fresh ingredients.</p>
+        <span class="price">€12.50</span>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700">
+      <div>
+        <h3>Fresh Salad</h3>
+        <p>Fresh vegetables with a special dressing.</p>
+        <span class="price">€9.50</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2 class="title">Our Story</h2>
+
+  <p>
+    Welcome to The Golden Fork, where great food
+    meets a welcoming atmosphere. We believe in
+    fresh ingredients, excellent service and
+    memorable dining experiences.
+  </p>
+</section>
+
+<section class="booking" id="booking">
+  <h2 class="title">Book Your Table</h2>
+
+  <p class="intro">
+    Planning a special evening? Contact us to reserve your table.
+  </p>
+
+  <a class="button" href="mailto:hello@example.com?subject=Table%20Reservation">
+    Make a Reservation
+  </a>
+</section>
+
+<footer>
+  <p>© 2026 The Golden Fork. Demo website by Akram Technologies.</p>
+</footer>
+
+</body>
+</html>
