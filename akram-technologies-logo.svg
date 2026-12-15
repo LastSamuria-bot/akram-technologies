@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" role="img" aria-labelledby="title">
+<title id="title">Akram Technologies</title>
+<defs>
+<linearGradient id="blue" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#006BFF"/><stop offset="1" stop-color="#00D4FF"/></linearGradient>
+<linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#AEBBCC"/></linearGradient>
+</defs>
+<g transform="translate(12 8)">
+<path d="M18 145 L83 20 Q90 6 101 20 L158 125 L125 125 L91 61 L48 145 Z" fill="url(#blue)"/>
+<path d="M71 112 L143 112 L164 145 L132 145 L119 126 L59 126 Z" fill="url(#silver)"/>
+<path d="M90 105 C118 94 145 80 165 55 C154 91 127 119 95 132 Z" fill="url(#blue)"/>
+</g>
+<text x="205" y="88" fill="#F4F7FB" font-family="Montserrat, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="1">AKRAM</text>
+<text x="208" y="132" fill="#00D4FF" font-family="Montserrat, Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="7">TECHNOLOGIES</text>
+</svg>
