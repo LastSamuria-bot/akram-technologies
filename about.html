@@ -1,0 +1,371 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>About Us | Akram Technologies</title>
+  <meta name="description" content="Discover Akram Technologies, a digital services company helping businesses build, innovate and grow online.">
+
+  <link rel="icon" type="image/png" href="favicon.png">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --navy: #07111f;
+      --card: #101f32;
+      --cyan: #38d6e8;
+      --blue: #6685ff;
+      --white: #f5f8ff;
+      --muted: #a7b4c8;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--navy);
+      color: var(--white);
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+
+    .logo img {
+      width: 210px;
+      height: auto;
+    }
+
+    nav {
+      display: flex;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: var(--muted);
+      font-size: 14px;
+      transition: .3s;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: var(--cyan);
+    }
+
+    .hero {
+      text-align: center;
+      padding: 100px 20px 85px;
+      background: radial-gradient(circle at top, rgba(56,214,232,.13), transparent 60%);
+    }
+
+    .tag {
+      color: var(--cyan);
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    h1 {
+      font-size: clamp(40px, 6vw, 65px);
+      line-height: 1.2;
+      margin: 20px 0;
+    }
+
+    h1 span {
+      background: linear-gradient(90deg, var(--cyan), var(--blue));
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: auto;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .section {
+      padding: 75px 8%;
+      max-width: 1400px;
+      margin: auto;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 55px;
+      align-items: center;
+    }
+
+    .about-grid h2,
+    .section-heading {
+      font-size: 35px;
+      margin-bottom: 20px;
+    }
+
+    .about-grid p {
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .highlight {
+      color: var(--cyan);
+    }
+
+    .info-box {
+      background: linear-gradient(145deg, #12243a, #0c1929);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 20px;
+      padding: 35px;
+    }
+
+    .info-box h3 {
+      font-size: 23px;
+      margin-bottom: 15px;
+    }
+
+    .info-box p {
+      color: var(--muted);
+    }
+
+    .values {
+      text-align: center;
+      background: rgba(255,255,255,.02);
+    }
+
+    .values > p {
+      color: var(--muted);
+      margin-bottom: 40px;
+    }
+
+    .value-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-top: 40px;
+    }
+
+    .value-card {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 16px;
+      padding: 30px 25px;
+    }
+
+    .value-card .icon {
+      font-size: 30px;
+      margin-bottom: 15px;
+    }
+
+    .value-card h3 {
+      margin-bottom: 12px;
+    }
+
+    .value-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .cta {
+      margin: 70px 8%;
+      padding: 65px 25px;
+      text-align: center;
+      border-radius: 22px;
+      background: linear-gradient(120deg, #12364a, #172b50);
+    }
+
+    .cta h2 {
+      font-size: 35px;
+      margin-bottom: 15px;
+    }
+
+    .cta p {
+      color: var(--muted);
+      margin-bottom: 25px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 14px 28px;
+      background: var(--cyan);
+      color: #06121e;
+      font-weight: bold;
+      border-radius: 8px;
+      transition: .3s;
+    }
+
+    .button:hover {
+      background: white;
+      transform: translateY(-3px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 35px 20px;
+      border-top: 1px solid rgba(255,255,255,.08);
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 750px) {
+      header {
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 16px;
+      }
+
+      .about-grid,
+      .value-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 70px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <a href="index.html" class="logo">
+    <img src="akram-technologies-logo.svg" alt="Akram Technologies">
+  </a>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html" class="active">About</a>
+    <a href="services.html">Services</a>
+    <a href="index.html#portfolio">Portfolio</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="tag">About Akram Technologies</div>
+  <h1>Technology with a<br><span>Purpose.</span></h1>
+  <p>
+    We help businesses build a stronger digital presence through
+    modern websites, thoughtful design and practical technology solutions.
+  </p>
+</section>
+
+<section class="section">
+  <div class="about-grid">
+
+    <div>
+      <div class="tag">Who We Are</div>
+      <h2>Building Better <span class="highlight">Digital Experiences.</span></h2>
+
+      <p>
+        Akram Technologies is a digital services brand based in Ireland,
+        focused on helping businesses establish and improve their online presence.
+      </p>
+
+      <p>
+        We combine modern web design, practical development and a
+        business-focused approach to create digital experiences that
+        are clear, accessible and useful.
+      </p>
+
+      <p>
+        Our goal is to make technology more approachable for businesses
+        and help them take their next step online.
+      </p>
+    </div>
+
+    <div class="info-box">
+      <h3>Our Approach</h3>
+      <p>
+        Every project starts with understanding the business, its goals
+        and the people it wants to reach.
+      </p>
+      <br>
+      <p>
+        We focus on clean design, responsive experiences and practical
+        solutions that can grow alongside the business.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section values">
+  <div class="tag">What Drives Us</div>
+  <h2 class="section-heading">Our Mission & Values</h2>
+
+  <p>
+    We believe good technology should make business simpler,
+    more accessible and more effective.
+  </p>
+
+  <div class="value-grid">
+
+    <div class="value-card">
+      <div class="icon">🎯</div>
+      <h3>Our Mission</h3>
+      <p>
+        To provide practical digital solutions that help businesses
+        build their online presence and reach their goals.
+      </p>
+    </div>
+
+    <div class="value-card">
+      <div class="icon">🚀</div>
+      <h3>Our Vision</h3>
+      <p>
+        To become a trusted digital technology partner for businesses
+        in Ireland and around the world.
+      </p>
+    </div>
+
+    <div class="value-card">
+      <div class="icon">🤝</div>
+      <h3>Our Values</h3>
+      <p>
+        Quality, transparency, creativity and a commitment to
+        continuous improvement.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Let's Build Something Great.</h2>
+  <p>Have an idea or a project? We would be happy to hear from you.</p>
+  <a class="button" href="mailto:akramzeyn@gmail.com">
+    Contact Our Team →
+  </a>
+</section>
+
+<footer>
+  <p>© 2026 Akram Technologies. All rights reserved.</p>
+  <p>Build. Innovate. Grow.</p>
+</footer>
+
+</body>
+</html>
+```
