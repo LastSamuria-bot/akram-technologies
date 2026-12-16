@@ -111,7 +111,7 @@
     .logo {
       font-family: 'Manrope', sans-serif;
       font-size: 22px;
-      font-weight: 800;w
+      font-weight: 800;
       letter-spacing: -.8px;
     }
 
@@ -684,12 +684,12 @@
   <img src="akram-technologies-logo.svg" alt="Akram Technologies" style="width:230px;height:auto;">
 </a>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu">☰</button>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-controls="navLinks" aria-expanded="false">☰</button>
 <ul class="nav-links" id="navLinks">
   <li><a href="index.html#home">Home</a></li>
   <li><a href="services.html">Services</a></li>
   <li><a href="about.html">About</a></li>
-  <li><a href="index.html#portfolio">Portfolio</a></li>
+  <li><a href="portfolio-akram-technologies-v2.html">Portfolio</a></li>
   <li><a href="index.html#process">Our Process</a></li>
   <li><a href="index.html#contact">Contact</a></li>
 </ul>
@@ -1016,14 +1016,23 @@
   const menuToggle = document.getElementById('menuToggle');
   const navLinks = document.getElementById('navLinks');
 
+  const setMenuOpen = (isOpen) => {
+    navLinks.classList.toggle('active', isOpen);
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+    menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+    menuToggle.textContent = isOpen ? '✕' : '☰';
+  };
+
   menuToggle.addEventListener('click', () => {
-    navLinks.classList.toggle('active');
+    setMenuOpen(menuToggle.getAttribute('aria-expanded') !== 'true');
   });
 
   document.querySelectorAll('.nav-links a').forEach(link => {
-    link.addEventListener('click', () => {
-      navLinks.classList.remove('active');
-    });
+    link.addEventListener('click', () => setMenuOpen(false));
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') setMenuOpen(false);
   });
 
   document.getElementById('year').textContent = new Date().getFullYear();

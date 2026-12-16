@@ -103,6 +103,35 @@
       .cta { padding: 27px 23px; align-items: flex-start; flex-direction: column; }
       .footer-inner { flex-direction: column; }
     }
+
+    .menu-toggle {
+      display: none;
+      color: var(--text);
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 8px 11px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+    .menu-toggle:focus-visible, nav a:focus-visible {
+      outline: 2px solid var(--cyan);
+      outline-offset: 4px;
+    }
+    @media (max-width: 750px) {
+      header { height: auto; min-height: 72px; padding: 12px 0; }
+      header .nav { flex-direction: row; align-items: center; flex-wrap: wrap; }
+      .menu-toggle { display: inline-grid; place-items: center; }
+      header nav#navLinks {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+        padding: 12px 0 6px;
+      }
+      header nav#navLinks.active { display: flex; }
+    }
   </style>
 </head>
 <body>
@@ -112,11 +141,12 @@
         <img src="akram-technologies-logo.svg" alt="Akram Technologies logo">
         <div>AKRAM <span>TECHNOLOGIES</span></div>
       </a>
-      <nav aria-label="Main navigation">
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-controls="navLinks" aria-expanded="false">☰</button>
+      <nav id="navLinks" aria-label="Main navigation">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="services.html">Services</a>
-        <a class="active" href="portfolio.html">Portfolio</a>
+        <a class="active" href="portfolio-akram-technologies-v2.html">Portfolio</a>
         <a class="nav-cta" href="index.html#contact">Contact Us&nbsp; ↗</a>
       </nav>
     </div>
@@ -213,5 +243,29 @@
       <span>Build. Innovate. Grow.</span>
     </div>
   </footer>
+
+<script>
+  const menuToggle = document.getElementById('menuToggle');
+  const navLinks = document.getElementById('navLinks');
+
+  const setMenuOpen = (isOpen) => {
+    navLinks.classList.toggle('active', isOpen);
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+    menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+    menuToggle.textContent = isOpen ? '✕' : '☰';
+  };
+
+  menuToggle.addEventListener('click', () => {
+    setMenuOpen(menuToggle.getAttribute('aria-expanded') !== 'true');
+  });
+
+  navLinks.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => setMenuOpen(false));
+  });
+
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') setMenuOpen(false);
+  });
+</script>
 </body>
 </html>
