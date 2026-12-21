@@ -10,7 +10,7 @@ https://lastsamuria-bot.github.io/akram-technologies/
 - Services: `services.html`
 - About: `about.html`
 - Portfolio: `portfolio.html` (see note below)
-- Portfolio source: `portfolio-akram-technologies-v2.html`
+- Online shop: `shop/index.html` (clothing and accessories storefront demo)\n- Portfolio source: `portfolio-akram-technologies-v2.html`
 - Restaurant concept: `restaurant-demo.html`
 - Barber concept: `barber-shop-demo.html`
 
