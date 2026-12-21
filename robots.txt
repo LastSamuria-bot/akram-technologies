@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lastsamuria-bot.github.io/akram-technologies/sitemap.xml
